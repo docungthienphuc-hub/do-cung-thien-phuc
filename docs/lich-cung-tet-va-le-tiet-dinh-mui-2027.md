@@ -26,10 +26,12 @@
 
 ## 2. Lịch Lễ Tiết Bốn Mùa Xuân – Hạ – Thu – Đông Năm 2027
 
+- [Vía Quan Thế Âm Đản Sanh 19/2 (26/03/2027) & Cách Lập Bàn Thờ Phật Tại Gia](https://docungthienphuc.com/kinh-nghiem-hay/cach-lap-ban-tho-phat-tai-gia-va-quy-tac-tho-chung-phat-gia-tien-nha-pho-chung-cu.html)
 - [Tiết Thanh Minh 2027 (05/04 – 19/04/2027 DL) & Tết Hàn Thực 09/04/2027](https://docungthienphuc.com/kinh-nghiem-hay/tet-thanh-minh-nam-2027-dinh-mui-ngay-nao-mam-cung-tao-mo-va-van-khan.html)
 - [Giỗ Tổ Hùng Vương Mùng 10/3 Năm 2027 (Thứ Sáu 16/04/2027 DL — Nghỉ 3 Ngày)](https://docungthienphuc.com/kinh-nghiem-hay/gio-to-hung-vuong-mung-10-thang-3-nam-2027-ngay-nao-nghi-may-ngay-mam-le-va-van-khan.html)
 - [Đại Lễ Phật Đản PL.2571 – 15/04 ÂL (Thứ Năm 20/05/2027 DL)](https://docungthienphuc.com/kinh-nghiem-hay/dai-le-phat-dan-nam-2027-ngay-nao-mam-cung-chay-tai-gia-nghi-thuc-tam-phat-van-khan.html)
 - [Tết Đoan Ngọ Mùng 5/5 ÂL (Thứ Tư 09/06/2027 DL)](https://docungthienphuc.com/kinh-nghiem-hay/tet-doan-ngo-mung-5-thang-5-nam-2027-ngay-nao-mam-cung-giet-sau-bo-gio-ngo-van-khan.html)
+- [Lễ Thất Tịch Mùng 7/7 ÂL (Chủ Nhật 08/08/2027 DL — Chè Đậu Đỏ & Thất Nương Bà Mụ)](https://docungthienphuc.com/kinh-nghiem-hay/le-cung-that-tich-mung-7-thang-7-nam-2027-ngay-nao-mam-che-dau-do-gia-tien-van-khan.html)
 - [Đại Lễ Rằm Tháng 7 Vu Lan & Xá Tội Vong Nhân (Thứ Hai 16/08/2027 DL)](https://docungthienphuc.com/kinh-nghiem-hay/cung-ram-thang-7-nam-2027-dinh-mui-ngay-gio-dep-3-mam-le-vu-lan-xa-toi-vong-nhan.html)
 - [Giỗ Tổ Sân Khấu 12/8 Năm 2027 (Chủ Nhật 12/09/2027 DL — Ngày Sân Khấu Việt Nam)](https://docungthienphuc.com/kinh-nghiem-hay/gio-to-san-khau-12-thang-8-nam-2027-ngay-nao-mam-le-heo-quay-cung-to-nghe-van-khan.html)
 - [Tết Trung Thu Rằm Tháng 8 (Thứ Tư 15/09/2027 DL)](https://docungthienphuc.com/kinh-nghiem-hay/tet-trung-thu-ram-thang-8-nam-2027-ngay-nao-mam-co-trong-trang-gia-tien-van-khan.html)
