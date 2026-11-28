@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://docungthienphuc.com/#organization",
+      "name": "Đồ Cúng Thiên Phúc",
+      "legalName": "CÔNG TY TNHH ĐỒ CÚNG THIÊN PHÚC",
+      "taxID": "0317454404",
+      "vatID": "0317454404",
+      "url": "https://docungthienphuc.com/",
+      "email": "docungthienphuc@gmail.com",
+      "telephone": "+84-787-933-69",
+      "priceRange": "1.136.000 VNĐ - 7.851.000 VNĐ (Chưa VAT 8%)",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "34 Trần Bá Giao, P. An Nhơn",
+        "addressLocality": "TP.HCM",
+        "addressRegion": "TP.HCM",
+        "postalCode": "700000",
+        "addressCountry": "VN"
+      },
+      "department": [
+        {
+          "@type": "LocalBusiness",
+          "name": "Kho Bếp Trung Tâm Đồ Cúng Thiên Phúc - Thạnh Lộc Q.12",
+          "telephone": "+84-911-845-843",
+          "hasMap": "https://www.google.com/maps?cid=11042305655419349514",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "141/31 Thạnh Lộc 19, P. Thạnh Lộc",
+            "addressLocality": "TP.HCM",
+            "addressRegion": "TP.HCM",
+            "postalCode": "700000",
+            "addressCountry": "VN"
+          }
+        }
+      ],
+      "sameAs": [
+        "https://docungthienphuc.com/wiki/do-cung-thien-phuc/",
+        "https://www.facebook.com/docungthienphuc",
+        "https://www.youtube.com/@docungthienphuc",
+        "https://www.youtube.com/channel/UCya4M9gmRZ-Pblaan6iqd4A",
+        "https://sites.google.com/view/do-cung-thien-phuc",
+        "https://docungthienphuc.blogspot.com/",
+        "https://github.com/docungthienphuc-hub",
+        "https://github.com/docungthienphuc-hub/do-cung-thien-phuc",
+        "https://www.google.com/maps/d/viewer?mid=1Dp50ZusJtB-H830vBakx33EGOmhAdRE",
+        "https://www.google.com/maps?cid=11042305655419349514",
+        "https://www.google.com/maps?cid=6128063924342283411",
+        "https://www.google.com/maps?cid=8959484519270596000",
+        "https://www.google.com/maps?cid=7243952897444399594",
+        "https://www.google.com/maps?cid=5427164636743184112",
+        "https://www.google.com/maps?cid=1534258582990209352",
+        "https://www.google.com/maps?cid=1497425516430042256",
+        "https://www.google.com/maps?cid=2328251963522999055",
+        "https://www.google.com/maps?cid=11551567035788712931",
+        "https://www.google.com/maps?cid=7499860791301082127"
+      ]
+    }
+  ]
+}
