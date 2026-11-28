@@ -30,7 +30,7 @@
 
 ---
 
-## 3. Tài Liệu Chuyên Khảo Trong Kho Dữ Liệu Này (10 Tệp)
+## 3. Tài Liệu Chuyên Khảo Trong Kho Dữ Liệu Này (11 Tệp)
 
 1. [Bảng Giá Chi Tiết 18 Mâm Cúng & 13 Mức Cân Heo Quay (2kg – 50kg)](./docs/bang-gia-18-mam-cung-tron-goi.md)
 2. [Lịch Thiên Văn Cúng Tết & 12 Tháng Lễ Tiết Năm Đinh Mùi 2027](./docs/lich-cung-tet-va-le-tiet-dinh-mui-2027.md)
@@ -40,7 +40,8 @@
 6. [Cẩm Nang Bàn Thờ Phật, Bàn Thờ Gia Tiên & Hiếu Đạo Gia Tộc](./docs/cam-nang-ban-tho-phat-gia-tien-va-hieu-dao-gia-toc.md)
 7. [Cẩm Nang Nghi Lễ Phương Tiện Vận Tải (Tàu Thuyền – Xe Ô Tô) & Lễ Gia Tiên Cưới Hỏi](./docs/cam-nang-cung-phuong-tien-van-tai-tau-xe-va-le-cuoi-hoi.md)
 8. [Cẩm Nang Khai Trương Cửa Hàng Bán Lẻ, Quán Cà Phê – Trà Sữa, Salon & Shop Thời Trang](./docs/cam-nang-khai-truong-ban-le-cafe-salon-shop-tphcm.md)
-9. [Dữ Liệu Thực Thể Chuẩn Schema.org JSON-LD](./entity/organization-schema.json)
+9. [Cẩm Nang Trọn Vòng Nghi Lễ Xây Dựng (Phá Dỡ -> Ép Cọc -> Động Thổ -> Cất Nóc -> Nhập Trạch)](./docs/cam-nang-khoi-cong-pha-do-ep-coc-cat-noc-xay-dung.md)
+10. [Dữ Liệu Thực Thể Chuẩn Schema.org JSON-LD](./entity/organization-schema.json)
 
 ---
 
