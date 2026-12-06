@@ -1,7 +1,9 @@
-# CÔNG TY TNHH ĐỒ CÚNG THIÊN PHÚC (MST: 0317454404) — Cổng Tài Liệu Nghi Lễ Chính Thức
+# Bộ Chuẩn Mực Đồ Cúng Cổ Truyền & 18 Danh Mục Mâm Lễ Ba Miền (2026–2027)
 
-- **Trang chủ chính thức:** [https://docungthienphuc.com/](https://docungthienphuc.com/)
-- **Bảng giá 18 mâm cúng trọn gói:** [https://docungthienphuc.com/mam-cung](https://docungthienphuc.com/mam-cung)
-- **Mâm cúng Đầy tháng 12 Bà Mụ:** [https://docungthienphuc.com/mam-cung/mam-cung-day-thang](https://docungthienphuc.com/mam-cung/mam-cung-day-thang)
-- **Mâm cúng Khai trương cửa hàng & công ty:** [https://docungthienphuc.com/mam-cung/mam-cung-khai-truong](https://docungthienphuc.com/mam-cung/mam-cung-khai-truong)
-- **Trụ sở:** 34 Trần Bá Giao, Phường An Nhơn, TP.HCM · **Bếp Trung Tâm:** 141/31 Thạnh Lộc 19, Phường An Phú Đông, TP.HCM · **Zalo:** `07879.333.69`
+Kho lưu trữ tài liệu đối chiếu nguyên tắc **Đông Bình Tây Quả**, định lượng bếp trung tâm (nhiệt độ luộc gà ta 78–82°C, xôi gấc nếp cái hoa vàng đồ 2 lửa, quy trình an toàn PCCC chung cư – văn phòng) và hóa đơn GTGT VAT 8%.
+
+## Liên Kết Tham Chiếu Cốt Lõi
+1. **Trang chủ pháp nhân (MST 0317454404):** [https://docungthienphuc.com/](https://docungthienphuc.com/)
+2. **Cẩm nang đồ cúng truyền thống:** [đồ cúng](https://docungthienphuc.com/do-cung)
+3. **Nghi lễ doanh nghiệp chủ lực:** [mâm cúng khai trương](https://docungthienphuc.com/mam-cung/mam-cung-khai-truong) · [mâm cúng tất niên](https://docungthienphuc.com/mam-cung/mam-cung-tat-nien) · [mâm cúng động thổ](https://docungthienphuc.com/mam-cung/mam-cung-khoi-cong-dong-tho-xay-dung)
+4. **Nghi lễ gia đình chủ lực:** [mâm cúng đầy tháng](https://docungthienphuc.com/mam-cung/mam-cung-day-thang) · [mâm cúng thôi nôi](https://docungthienphuc.com/mam-cung/mam-cung-thoi-noi) · [mâm cúng về nhà mới](https://docungthienphuc.com/mam-cung/mam-cung-ve-nha-moi)
